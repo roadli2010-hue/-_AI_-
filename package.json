@@ -1,0 +1,25 @@
+{
+  "name": "zhi-ming-bazi",
+  "version": "1.0.0",
+  "description": "知命 · 八字排盘系统 - 含付费用户历史推演存档",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.5.2",
+    "https-proxy-agent": "^9.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "winston": "^3.19.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
